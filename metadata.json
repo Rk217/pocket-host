@@ -1,0 +1,6 @@
+{
+  "name": "PocketHost",
+  "description": "Turn any mobile phone into an end-to-end encrypted file host server accessible across any network worldwide.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
